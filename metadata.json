@@ -1,0 +1,6 @@
+{
+  "name": "SpringCraft — Java & Spring Boot AI REST API",
+  "description": "A REST API and interactive developer workbench powered by Gemini that answers Java and Spring Boot questions with an expert system prompt and multi-turn conversation memory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

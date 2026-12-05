@@ -1,0 +1,21 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "buildCommand": "vite build",
+  "outputDirectory": "dist",
+  "functions": {
+    "api/index.ts": {
+      "includeFiles": "java-spring-ai/**"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "/api/index"
+    },
+    {
+      "source": "/((?!api/|assets/|sw\\.js|workbox-|manifest\\.webmanifest|offline\\.html|icon\\.svg|apple-touch-icon\\.png|pwa-).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
