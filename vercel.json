@@ -10,8 +10,8 @@
   },
   "rewrites": [
     {
-      "source": "/api/(.*)",
-      "destination": "/api/index"
+      "source": "/(.*)",
+      "destination": "/index.html"
     },
     {
       "source": "/((?!api/|assets/|sw\\.js|workbox-|manifest\\.webmanifest|offline\\.html|icon\\.svg|apple-touch-icon\\.png|pwa-).*)",
